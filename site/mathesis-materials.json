@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "booth-vraciu-2026-determinant-degree"
+}

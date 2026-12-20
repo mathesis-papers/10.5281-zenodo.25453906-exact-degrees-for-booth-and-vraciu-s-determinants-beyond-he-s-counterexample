@@ -1,0 +1,271 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Exact degrees for Booth and Vraciu's determinants beyond He's counterexample},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Binomial determinants, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Exact degrees for Booth and Vraciu's determinants\\beyond He's counterexample}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend Zixuan He's counterexample (3 December 2026, \cite{He})
+to Booth and Vraciu's Conjecture~3.7 (arXiv:2612.00554v1, p.~20)
+by proving that their degree formula holds exactly when $L-2K+2a_3\le9$
+in the stated range. We compare the leading coefficients when two
+row selections attain He's quadratic bound. This also determines the
+degree without the restriction $L\le2K$ and identifies exactly when
+the determinant vanishes identically.
+\end{abstract}
+
+\section{The degree formula}
+
+Booth and Vraciu use two determinant polynomials to detect failure of
+the weak Lefschetz property for a family of monomial almost complete
+intersections. The degree bounds the number of exceptional integers of
+each parity. He \cite[abstract]{He}
+obtained degree $83$ in place of $82$ for both parities at $(5,10,5)$.
+His two Laplace expansions give a quadratic upper bound indexed by the
+number of upper rows in the right minor. The issue for general parameters
+is whether terms of equal degree cancel.
+
+Work over a field of characteristic zero. Write $a=a_3$ and take integers
+$K,a\ge1$, $L\ge K+a$. Put $\delta=L-K$ and fix $\varepsilon\in\{0,1\}$
+independently of $t$. Write $\binom{x}{k}=x(x-1)\cdots(x-k+1)/k!$ for
+$k\ge0$, with empty product one, and zero for $k<0$. The matrix
+$A^{(\varepsilon)}(t)$ of \cite[(10)--(11), p.~7]{BV} has $2L$ rows and
+columns, numbered from one. For $1\le j\le 2L-a$ and $0\le\ell<a$, we have
+\[
+ A_{ij}=\begin{cases}
+ \binom{t}{i-j+K} & i\le L,\\
+ \binom{t}{j-i+\delta} & i>L,
+ \end{cases}
+ \qquad
+ A_{i,2L-a+1+\ell}=\begin{cases}
+ (-1)^{\delta+i-\ell}\binom{t+L-i+\ell}{a-1}&i\le L,\\
+ (-1)^{i-K-\ell+\varepsilon}\binom{2L-i+\ell}{a-1}&i>L.
+ \end{cases}
+\]
+Set $D_\varepsilon(t)=\det A^{(\varepsilon)}(t)$ and $c=\delta-K+2a$.
+Under the additional condition $L\le2K$ in \cite[(12), p.~8]{BV},
+Conjecture~3.7 predicts $\deg D_\varepsilon=L^2-a\delta+\max\{0,c-3\}$.
+
+\begin{theorem}\label{main}
+For $K,a\ge1$ and $L\ge K+a$, the polynomial $D_\varepsilon$ is zero
+if and only if $L=2K+a$, $a$ is odd and $\varepsilon=0$.
+In all other cases
+\[
+ \deg D_\varepsilon=L^2-a\delta+
+ \max_{h\in\{0,\ldots,a\}} h(c-3h).
+\]
+\end{theorem}
+
+\section{Expansion by the last columns}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+We first derive He's bound \cite[display for $B(p)$]{He} with $h=p$.
+Expand along the last $a$ columns, choosing $h$ upper and $a-h$ lower
+rows for them. We compute the degree and leading coefficient
+of the sum for each fixed $h$. All coefficient comparisons take place
+in $\mathbb Q$, which embeds into the ground field.
+
+\paragraph{The right minor.}
+Put $V(b)=\prod_{j=0}^{b-1}j!$ for $b\ge0$.
+After removing row and column signs the chosen rows have entries
+$\binom{x_i+\ell}{a-1}$, where $x_i=t+L-i$ above and $x_i=2L-i$ below.
+Replace column $\ell$ by the $\ell$th forward difference at column zero.
+This unit triangular transformation gives $\binom{x_i}{a-1-\ell}$
+by Pascal's identity. Reversing the columns gives polynomials of successive
+degrees $0,\ldots,a-1$ with leading coefficients $1/j!$ in degree $j$.
+A triangular change to monomials therefore gives the minor up to sign as
+\[
+ \frac{1}{V(a)}\prod_{i<i'}(x_{i'}-x_i),
+\]
+over chosen rows. Within each half all differences are nonzero constants.
+Each of the $h(a-h)$ cross pairs contributes one degree.
+
+\paragraph{The left minors.}
+Let $U,B$ be the remaining upper and lower row sets, of sizes $n=L-h$
+and $m=L-a+h$. Expand the remaining determinant by assigning a set $S$
+of $n$ left columns to $U$ and the complementary left columns to $B$.
+Every nonzero permutation product in these two minors has degree
+\[
+ \sum_{i\in U}(i+K)-\sum_{i\in B}(i-\delta)
+ +\sum_{j=1}^{2L-a}j-2\sum_{j\in S}j.
+\]
+Thus the unique maximizing sets are
+\[
+ U=\{h+1,\ldots,L\},\qquad B=\{L+1,\ldots,L+m\},\qquad S=\{1,\ldots,n\}.
+\]
+Indeed $U$ uses the largest possible indices and $B,S$ the smallest.
+At this choice the two minors, transposing the second, are of the form
+$G(b,s)=[\binom{t}{s+i-j}]_{1\le i,j\le b}$ with
+$(b,s)=(n,K+h),(m,\delta-h)$ respectively. Both shifts are nonnegative.
+
+The determinant of $G(b,s)$ has degree $bs$ and leading coefficient
+\[
+ F(b,s)=\prod_{j=0}^{b-1}\frac{j!}{(s+j)!}
+\]
+for $s\ge0$, in agreement with \cite[Lemma~4.1, p.~21]{BV}. Indeed, every nonzero
+permutation product has degree $bs$. The coefficient is the determinant
+of $1/(s+i-j)!$, with negative factorial arguments giving zero.
+Multiplying row $i$ by $(s+i-1)!$ gives the falling factorials of
+$s+i-1$ of orders $j-1$, including zeros when $j-1>s+i-1$.
+These monic polynomials give the Vandermonde determinant $V(b)$.
+
+The rows used on the right are consecutive within each half, so their
+within-half differences contribute $V(h)V(a-h)$ up to sign.
+The maximizing choice thus attains degree
+\[
+ d_h=n(K+h)+m(\delta-h)+h(a-h)=L^2-a\delta+h(c-3h)
+\]
+with leading coefficient of magnitude
+\[
+ C_h=\frac{V(h)V(a-h)}{V(a)} F(n,K+h)F(m,\delta-h)>0.
+\]
+All other choices at this $h$ have smaller degree.
+
+\paragraph{Signs.}
+The coefficient is $(-1)^{h\delta+(a-h)(\varepsilon-K)}C_h$.
+Indeed, the chosen row indices in the Laplace sign cancel the indices
+in the row signs. The sum of the last $a$ column indices plus
+$\sum_{\ell=0}^{a-1}\ell$ is $2La$. Reversing the difference columns
+and taking the leading terms of the Vandermonde factors each contribute
+$(-1)^{\binom a2}$, since $x_{i'}-x_i$ has negative leading coefficient
+for every $i<i'$. The optimal second expansion uses the first $n$
+columns in order and has positive sign.
+
+\paragraph{Ties.}
+A unique maximum proves the formula. Otherwise two consecutive indices
+$h,h+1$ maximize the strictly concave quadratic, so $c=6h+3$.
+Put $r=a-2h-1$ and $f(x)=x(L-x)$. Cancelling factorials gives
+\[
+ R=\frac{C_{h+1}}{C_h}=
+ \frac{h!}{(a-h-1)!}\frac{(K+h)!}{(\delta-h-1)!}
+ \frac{(L-a+h)!}{(L-h-1)!}.
+\]
+The tie equation gives $K+h=\delta-h+2r-1$.
+
+If $r>0$, pair the $2r$ integers from $\delta-h$ to $K+h$
+by their sum $L$. The denominators pair in the same way, giving
+\[
+ R=\prod_{j=1}^r\frac{f(\delta-h+j-1)}{f(h+j)}>1 .
+\]
+Indeed $\delta\ge a=2h+1+r$ and $L=2(\delta-h+r)-1$, so
+$0<h+j<\delta-h+j-1<L/2$, where $f$ is increasing.
+
+If $r=-q<0$, the $2q$ integers from $K+h+1$ to $\delta-h-1$
+now occur in the numerator of $1/R$. Pairing again gives
+\[
+ R^{-1}=\prod_{j=1}^q\frac{f(K+h+j)}{f(h-q+j)}>1 .
+\]
+Here $h-q=a-h-1\ge0$ and $L=2(K+h+q)+1$, so both arguments
+are in $(0,L/2)$ and the numerator has the larger argument.
+Thus unequal magnitudes preclude cancellation in both cases.
+
+\paragraph{The symmetric case.}
+If $r=0$, then $R=1$, $a=2h+1$ and $L=2K+a$.
+Conversely these last two equalities give a tie at $h,h+1$.
+The relative sign is $(-1)^{L+\varepsilon}$, so the terms add
+for $\varepsilon=1$. For $\varepsilon=0$ the entire polynomial vanishes,
+as we now show.
+
+Reverse the $2L$ rows, with sign $(-1)^L$. Since $\delta=K+a$,
+this reverses the $2L-a$ left columns by the entry formula.
+The right columns form, over the rational function field in $t$,
+the evaluations of a basis of polynomials of degree below $a$
+with the indicated row weights. Indeed, the column differences above
+give such a basis after removal of the column signs.
+Row reversal sends $x_i$ to $t+L-1-x_i$ and preserves the row
+weights, since their exponents differ by $L+1$ modulo two.
+On monomials of degrees $0,\ldots,a-1$ this substitution is triangular
+with diagonal $(-1)^j$ in degree $j$. The combined column transformation
+therefore has determinant
+\[
+ (-1)^{\lfloor(2L-a)/2\rfloor+\binom a2}=(-1)^{L-1}.
+\]
+The two signs are opposite, forcing $D_0=0$ in characteristic zero.
+\end{proof}
+
+\section{Consequences}
+
+\begin{corollary}
+In the range of \cite[(12)]{BV}, Conjecture~3.7 gives the correct
+degree for either parity exactly when $c\le9$.
+\end{corollary}
+\begin{proof}
+The prediction retains $h=0,1$. The successive increments are
+$c-6h-3$, hence all increments after the first are nonpositive for
+$c\le9$. If $c>9$, then $2a\ge c>9$ and $h=2$ beats both terms.
+\end{proof}
+
+This recovers the degree $L^2-\delta$ for $a=1$
+\cite[Corollary~4.5, p.~25]{BV} and $43$ in \cite[Example~2.5, pp.~7--8]{BV}.
+At He's triple $(5,10,5)$, $c=10$ and the maximum at $h=2$ gives
+$75+8=83$ instead of $75+7=82$.
+
+\begin{corollary}
+The experimental suggestion after Conjecture~3.7 fails for $L>2K$.
+At $(5,11,5)$ both degrees are $101$ in place of $99$.
+At $(1,3,1)$ we have $D_0=0$ and $\deg D_1=7$.
+\end{corollary}
+\begin{proof}
+In the first case $c=11$ gives $121-30+2(11-6)=101$.
+In the second $c=3$ gives a tie on the symmetric line and $9-2=7$.
+\end{proof}
+
+\begin{corollary}
+Under \cite[Assumptions~1.2, p.~3]{BV}, with $K=(2a_2-a_1-a_3)/3$,
+$L=(a_1+a_2+a_3)/3$ and $a=a_3$, the number of integers $t\ge L$
+of each parity for which the algebra in \cite[Corollary~3.8, p.~20]{BV}
+fails the weak Lefschetz property is at most the degree in Theorem~\ref{main}.
+\end{corollary}
+\begin{proof}
+The inequalities $a_1+a_3\le a_2\le2a_1-a_3$ give $L\le2K$
+and $L-K\ge a_3$, respectively. Failure requires $D_\varepsilon(t)=0$
+for the corresponding parity by \cite[proof of Corollary~3.8]{BV}.
+Each nonzero polynomial has at most its degree many distinct roots.
+\end{proof}
+
+\paragraph{Formal scope.}
+The Lean theorem \href{https://github.com/the-omega-institute/trureturing/blob/8000fcd0b5cf526137f5f016fa62aeb690277f08/D5/S0/Certificates/Polynomials/BoothVraciuDeterminant/Refutation.lean}{\texttt{Refutation.result}}
+proves the negation of the universal prediction over $\mathbb Q$.
+At $(5,10,5)$ the entries are integers at
+nonnegative integers $t$. For $\varepsilon=0$ the proof uses
+\[
+ \sum_{j=0}^{83}(-1)^{83-j}\binom{83}{j}D_0(j)
+ \equiv 375536\pmod{1000003}.
+\]
+This is the 83rd forward difference at zero, which vanishes in degree
+at most 82 since each difference lowers positive degree. Evaluation
+uses the same polynomial at all indices. The exact degrees and the vanishing criterion follow from the written proof. The accompanying integer calculation checks degrees and leading coefficients on a finite set of triples.
+
+\begin{thebibliography}{9}
+\bibitem{BV} M.~D. Booth and A. Vraciu,
+\emph{A family of matrices detecting the weak Lefschetz property for
+monomial almost complete intersections in three variables},
+\href{https://arxiv.org/pdf/2612.00554v1}{arXiv:2612.00554v1} (2026).
+\bibitem{He} Z. He, \emph{A degree counterexample for Booth and Vraciu's parity determinants},
+3 December 2026, \href{https://api.datacite.org/dois/10.5281/zenodo.24767224}{DataCite abstract for doi:10.5281/zenodo.24767224}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

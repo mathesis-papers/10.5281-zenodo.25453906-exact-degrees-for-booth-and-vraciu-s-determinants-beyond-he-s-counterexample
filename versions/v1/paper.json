@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 73660,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "48a846e4906f544ee60c88fab1481aab8b8fdcebf4173c26aa522d8d8e3a90b2",
+      "sha256": "48a846e4906f544ee60c88fab1481aab8b8fdcebf4173c26aa522d8d8e3a90b2"
+    },
+    "source": {
+      "bytes": 8683,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "83812ca29bf0298a33ce073374883f6fc42eef16742c86be25d78e44068743ad",
+      "sha256": "83812ca29bf0298a33ce073374883f6fc42eef16742c86be25d78e44068743ad"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Zixuan He's counterexample (3 December 2026) to Booth and Vraciu's Conjecture 3.7 (arXiv:2612.00554v1, p. 20) by proving that their degree formula holds exactly when L-2K+2a₃ ≤ 9 in the stated range. We compare the leading coefficients when two row selections attain He's quadratic bound. This also determines the degree without the restriction L ≤ 2K and identifies exactly when the determinant vanishes identically.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "8000fcd0b5cf526137f5f016fa62aeb690277f08",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/8000fcd0b5cf526137f5f016fa62aeb690277f08/D5/S0/Certificates/Polynomials/BoothVraciuDeterminant/Refutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 73660,
+      "sha256": "48a846e4906f544ee60c88fab1481aab8b8fdcebf4173c26aa522d8d8e3a90b2",
+      "url": "/api/v1/collected-papers/booth-vraciu-2026-determinant-degree/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T14:22:44.369814574Z",
+    "record": "booth-vraciu-2026-determinant-degree",
+    "repository_name": "10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample",
+    "source": {
+      "bytes": 8683,
+      "sha256": "83812ca29bf0298a33ce073374883f6fc42eef16742c86be25d78e44068743ad",
+      "url": "/api/v1/collected-papers/booth-vraciu-2026-determinant-degree/files/source?version=1"
+    },
+    "title": "Exact degrees for Booth and Vraciu’s determinants beyond He’s counterexample",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T14:22:44.369814574Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "booth-vraciu-2026-determinant-degree"
+  }
+}
