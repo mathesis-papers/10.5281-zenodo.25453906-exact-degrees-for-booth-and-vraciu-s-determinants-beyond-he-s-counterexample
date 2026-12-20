@@ -5,13 +5,15 @@
 We extend Zixuan He's counterexample (3 December 2026) to Booth and Vraciu's Conjecture 3.7 (arXiv:2612.00554v1, p. 20) by proving that their degree formula holds exactly when L-2K+2a₃ ≤ 9 in the stated range. We compare the leading coefficients when two row selections attain He's quadratic bound. This also determines the degree without the restriction L ≤ 2K and identifies exactly when the determinant vanishes identically.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25453907](https://doi.org/10.5281/zenodo.25453907)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25453906](https://doi.org/10.5281/zenodo.25453906)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [booth-vraciu-2026-determinant-degree](https://mathesis-omega-research.apps.chrono-ai.fun/papers/booth-vraciu-2026-determinant-degree?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Exact degrees for Booth and Vraciu’s determinants beyond He’s counterexample. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/booth-vraciu-2026-determinant-degree?version=1
+Haobo Ma, Wenlin Zhang (2026). Exact degrees for Booth and Vraciu’s determinants beyond He’s counterexample. Mathesis, version 1. https://doi.org/10.5281/zenodo.25453907
 
 ## Statement progress
 
